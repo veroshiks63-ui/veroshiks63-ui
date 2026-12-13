@@ -22,19 +22,19 @@ My three RDAMP case studies explore different aspects of business analytics usin
 
 Exploring workforce composition, employee absenteeism, data quality and workforce patterns.
 
-"View Project" (https://github.com/veroshiks63-ui/mega-supermart-workforce-analysis)
+[View Project](https://github.com/veroshiks63-ui/mega-supermart-workforce-analysis)
 
 2. Retail Sales & Staffing Efficiency
 
 Using SQL and SQLite to investigate retail sales, labour efficiency, staffing patterns and business performance.
 
-"View Project" (https://github.com/veroshiks63-ui/mega-supermart-sales-staffing)
+[View Project](https://github.com/veroshiks63-ui/mega-supermart-sales-staffing)
 
 3. Store Performance Analysis (2024–2025)
 
 Comparing year-on-year store performance, sales, footfall and conversion, including my individual contribution to a collaborative group project.
 
-"View Project" (https://github.com/veroshiks63-ui/mega-supermart-store-performance)
+[View Project](https://github.com/veroshiks63-ui/mega-supermart-store-performance)
 
 🌱 Currently Learning
 
@@ -49,24 +49,8 @@ To grow as a data analyst, gain practical experience and use data-driven insight
 
 🤝 Connect With Me
 
-- "LinkedIn" (https://www.linkedin.com/in/veronica-gitau-737881278/)
-- "GitHub" (https://github.com/veroshiks63-ui)
+- [LinkedIn](https://www.linkedin.com/in/veronica-gitau-737881278/)
+- [GitHub](https://github.com/veroshiks63-ui)
 
----
 
 All Mega Supermart projects are educational RDAMP case studies using supplied simulated data. They are not commercial client engagements.
-
-<!--
-**veroshiks63-ui/veroshiks63-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
