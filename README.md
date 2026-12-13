@@ -1,4 +1,4 @@
-Hello, I'm Veronica Wanjiku Gitau 👋
+#Hello, I'm Veronica Wanjiku Gitau 👋
 
 Aspiring Data Analyst | Data Science Learner
 
@@ -6,7 +6,7 @@ I am developing my skills in data analytics and data science, with a particular 
 
 Through the Retail Data Analytics and Management Programme (RDAMP), I have worked on practical case studies involving workforce analytics, retail sales performance and business intelligence.
 
-🛠️ Technical Skills
+##🛠️ Technical Skills
 
 - Programming: Python
 - Data Analysis: Pandas, Exploratory Data Analysis (EDA)
@@ -14,7 +14,7 @@ Through the Retail Data Analytics and Management Programme (RDAMP), I have worke
 - Tools: Google Colab, Google Drive
 - Visualisation: Python-based charts and dashboards
 
-📊 Featured Projects
+##📊 Featured Projects
 
 My three RDAMP case studies explore different aspects of business analytics using simulated organisational data.
 
@@ -36,18 +36,18 @@ Comparing year-on-year store performance, sales, footfall and conversion, includ
 
 [View Project](https://github.com/veroshiks63-ui/mega-supermart-store-performance)
 
-🌱 Currently Learning
+##🌱 Currently Learning
 
 - Data analytics and data science
 - SQL and database management
 - Business intelligence and data storytelling
 - Machine learning fundamentals
 
-🎯 My Goal
+##🎯 My Goal
 
 To grow as a data analyst, gain practical experience and use data-driven insights to contribute to meaningful business decisions.
 
-🤝 Connect With Me
+##🤝 Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/veronica-gitau-737881278/)
 - [GitHub](https://github.com/veroshiks63-ui)
