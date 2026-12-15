@@ -34,7 +34,7 @@ Using SQL and SQLite to investigate retail sales, labour efficiency, staffing pa
 
 Comparing year-on-year store performance, sales, footfall and conversion, including my individual contribution to a collaborative group project.
 
-[View Project](https://github.com/veroshiks63-ui/mega-supermart-store-performance)
+[Task 3 – Store Performance Analysis](https://github.com/veroshiks63-ui/task-3-store-performance-analysis)
 
 ## 🌱 Currently Learning
 
